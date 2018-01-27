@@ -1,0 +1,1 @@
+Get a better grip on your coding language which can help you with [static code analysis](https://www.checkmarx.com/technology/static-code-analysis-sca/) which is good to enhance your coding skills. For more information, you can always talk to Checkmarx experts who can come up with the best solutions to help your skills and management in the most appropriate manner. 
